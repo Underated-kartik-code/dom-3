@@ -9,8 +9,8 @@ btn.addEventListener('click',()=>{
     var c2=Math.floor(Math.random()*256)
     var c3=Math.floor(Math.random()*256)
 
-    var a = Math.random()*80;
-    var b = Math.random()*80;
+    var a = Math.random()*100;
+    var b = Math.random()*100;
     var c = Math.random()*360;
 
     div.style.height = "50px"
